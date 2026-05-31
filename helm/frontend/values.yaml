@@ -1,0 +1,3 @@
+image:
+  repository: 397059225137.dkr.ecr.eu-west-2.amazonaws.com/webserver-frontend
+  tag: latest
